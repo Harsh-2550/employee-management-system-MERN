@@ -1,0 +1,20 @@
+[
+    {
+        "name": "ravi",
+        "email": "ravi@gmail.com",
+        "password": "kU6ibva1",
+        "createdAt": "2026-11-30T11:21:33.074Z"
+    },
+    {
+        "name": "amit",
+        "email": "amit@gmail.com",
+        "password": "VApnmPVn",
+        "createdAt": "2026-11-30T11:22:04.435Z"
+    },
+    {
+        "name": "arun",
+        "email": "arun@gmail.com",
+        "password": "frBRR3r8",
+        "createdAt": "2026-11-30T11:22:30.267Z"
+    }
+]
